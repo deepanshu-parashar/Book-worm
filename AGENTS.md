@@ -25,3 +25,17 @@ Needs Node 22 or newer. Run `npm install` first.
   no score. Never invent one.
 - A catalogue being down must not fail a scan; skip it.
 - Real Claude calls cost money. Use sample data (`MOCK=1`) unless asked.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in this repo's GitHub Issues, via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default triage labels, used as named. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
